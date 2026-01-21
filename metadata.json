@@ -1,0 +1,7 @@
+{
+  "name": "PulseKeep",
+  "description": "A premium, VPN-style connectivity maintainer that runs in the background to keep hosts alive.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "appId": "com.pulsekeep.app",
+  "appName": "PulseKeep",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
